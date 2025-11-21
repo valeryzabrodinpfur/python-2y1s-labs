@@ -1,0 +1,4 @@
+blackjack_bot/.env
+blackjack_bot/blackjack.db
+blackjack_bot/venv
+blackjack_bot/__pycache__
